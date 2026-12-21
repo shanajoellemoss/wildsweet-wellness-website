@@ -94,7 +94,7 @@ nav .btn{min-height:44px;padding:8px 20px;font-size:15px}
 @media(max-width:820px){.hero .in{grid-template-columns:1fr}.heroimg{max-width:460px;width:100%;margin:0 auto}.heroimg .tag{left:8px}}
 /* hero: full photo with text on top */
 .hero{position:relative;padding:0!important}
-.hero .in{display:flex!important;align-items:center;justify-content:center;max-width:none;padding:0;position:relative;min-height:clamp(415px,56vh,531px)}
+.hero .in{display:flex!important;align-items:center;justify-content:center;max-width:none;padding:0;position:relative;min-height:clamp(440px,calc(100svh - 115px),760px)}
 .heroimg{position:absolute!important;inset:0;max-width:none!important;margin:0!important;width:auto!important}
 .heroimg .arch{position:absolute;inset:0;aspect-ratio:auto!important;border-radius:0!important;box-shadow:none;height:100%}
 .heroimg .arch::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgb(35 22 20/.42),transparent 75%),linear-gradient(180deg,rgb(35 22 20/.34),rgb(35 22 20/.5))}
@@ -104,7 +104,7 @@ nav .btn{min-height:44px;padding:8px 20px;font-size:15px}
 .hero .lab{opacity:.95}
 .hero .lede{font-size:clamp(18px,1.6vw,21px)}
 .hero .cta{justify-content:center}
-@media(max-width:620px){.hero .in{min-height:min(465px,65vh)}.hero .in>div:first-child{padding:56px 20px}}
+@media(max-width:620px){.hero .in{min-height:clamp(420px,72svh,620px)}.hero .in>div:first-child{padding:56px 20px}}
 
 
 /* quote band */
@@ -258,7 +258,7 @@ footer .f{display:flex;gap:22px;flex-wrap:wrap}
 <header class="band hero" id="top"><div class="in">
   <div>
     
-    <span class="lab">Functional medicine and culinary craft</span><h1 style="width: 440px; max-width: 100%; min-height: 48px;">Wildsweet wellness</h1>
+    <span class="lab">Functional medicine and culinary craft</span><h1 style="width: 440px; max-width: 100%; min-height: 48px;">Wildsweet wellness</h1><div class="cta"><a class="btn" href="https://my.practicebetter.io/#/689bc892283d67d2d5078440/bookings?s=68be2bdc8657e75edbff2be2" target="_blank" rel="noopener">Book a free call</a></div>
     
     
   </div>
