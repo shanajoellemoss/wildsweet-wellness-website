@@ -243,7 +243,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--rose)}
 footer .f{display:flex;gap:22px;flex-wrap:wrap}
 .social{display:flex;gap:10px}.social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--soft);transition:color .2s,border-color .2s}.social a:hover{color:var(--rose);border-color:var(--rose)}
 .intban{aspect-ratio:21/7;border-radius:28px;margin:0 0 clamp(28px,4vw,44px)}@media(max-width:620px){.intban{aspect-ratio:3/2}}
-.resetbar{display:block;background:var(--rose);color:#fff;text-align:center;padding:12px 20px;font-size:16px;line-height:1.4;text-decoration:none}.resetbar b{font-weight:600}.resetbar span{white-space:nowrap;text-decoration:underline;margin-left:6px}.resetbar:hover{filter:brightness(1.05)}.in>.resetbar{border-radius:14px;margin:0 0 24px}.also{margin:-8px 0 24px;color:var(--soft)}.also a,.floc a{color:inherit}
+.resetbar{display:block;background:var(--rose);color:#fff;text-align:center;padding:12px 20px;font-size:16px;line-height:1.4;text-decoration:none}.resetbar b{font-weight:600}.resetbar span{white-space:nowrap;text-decoration:underline;margin-left:6px}.resetbar:hover{filter:brightness(1.05)}.in>.resetbar{border-radius:14px;margin:0 0 24px}body[data-view=home] nav .btn{display:none}.also{margin:-8px 0 24px;color:var(--soft)}.also a,.floc a{color:inherit}
 </style>
 <style id="brand-vars"></style>
 
@@ -412,7 +412,7 @@ const BOOK='mailto:booking@shanajoelle.com';
 
 const views=[...document.querySelectorAll('[data-view]')];
 function route(){const h=decodeURIComponent(location.hash.slice(1));const t=h?document.getElementById(h):null;const v=t?t.closest('[data-view]'):null;const name=v?v.dataset.view:'home';
- views.forEach(x=>{x.hidden=x.dataset.view!==name});
+ views.forEach(x=>{x.hidden=x.dataset.view!==name});document.body.dataset.view=name;
  document.querySelectorAll('.links a').forEach(a=>{a.getAttribute('href')==='#'+name?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  const changed=route.last!==name;route.last=name;
  if(t&&!t.hasAttribute('data-view')&&h!=='top'){requestAnimationFrame(()=>t.scrollIntoView({behavior:changed?'instant':'smooth'}))}else{window.scrollTo({top:0,behavior:'instant'})}}
